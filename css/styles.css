@@ -831,3 +831,4 @@ main .email-copy, main .btn,
   line-height: 1.6;
   max-width: none;
 }
+.caption-bold { font-size: 1.1em; font-weight: 700; }
