@@ -16,6 +16,7 @@
   .pink-frame { background: #cc3554; padding: 12px; }
   .pink-frame .media { margin: 0; }
   .pink-caption { color: #cc3554; margin-top: 12px; text-align: left; font-size: 0.95em; line-height: 1.5; }
+  .caption-bold { font-size: 1.1em; font-weight: 700; margin-top: 24px; }
   .board-photos { display: flex; flex-direction: column; gap: 32px; margin-top: 40px; }
   .text-with-photo { display: grid; grid-template-columns: 1fr; gap: 32px; margin-top: 48px; align-items: start; }
   @media (min-width: 700px) {
@@ -23,8 +24,8 @@
     .board-photos { flex-direction: row; align-items: flex-start; gap: 24px; }
     .board-photos .pink-photo { flex: var(--grow, 1) 1 0; min-width: 0; }
     /* Tekst til venstre, palettbildet til høyre */
-    .text-with-photo { grid-template-columns: 3fr 2fr; gap: 40px; }
-    .text-with-photo > p { margin-top: 0; }
+    .text-with-photo { grid-template-columns: 2fr 1fr; gap: 48px; }
+    .text-with-photo .text-col > p:first-child { margin-top: 0; }
   }
 </style>
 </head>
@@ -88,8 +89,10 @@
       </div>
     </div>
     <div class="text-with-photo">
-      <p>Jeg tror det som gjør meg til den designeren jeg er, er kombinasjonen av mange år med kreativt arbeid og kunst i ungdommen, drivkraften jeg har i prosjekter og arbeid, og interessen min for tekniske løsninger og realfag. Jeg liker å stille spørsmål og være kritisk, noe jeg har fått tilbakemelding på at er en av styrkene jeg virkelig tar med meg inn i et team. Å holde oversikt over det store bildet, samtidig som jeg kan grave meg ned i detaljene, synes jeg er utrolig interessant.</p>
-      <p class="pink-caption caption-bold">Jeg synes at de mest spennende prosjektene er de der jeg kan føle meg som en forsker som kan begrave meg i innikt og systemer!</p>
+      <div class="text-col">
+        <p>Jeg tror det som gjør meg til den designeren jeg er, er kombinasjonen av mange år med kreativt arbeid og kunst i ungdommen, drivkraften jeg har i prosjekter og arbeid, og interessen min for tekniske løsninger og realfag. Jeg liker å stille spørsmål og være kritisk, noe jeg har fått tilbakemelding på at er en av styrkene jeg virkelig tar med meg inn i et team. Å holde oversikt over det store bildet, samtidig som jeg kan grave meg ned i detaljene, synes jeg er utrolig interessant.</p>
+        <p class="pink-caption caption-bold">Jeg synes at de mest spennende prosjektene er de der jeg kan føle meg som en forsker som kan begrave meg i innsikt og systemer!</p>
+      </div>
       <div class="pink-photo">
         <div class="pink-frame">
           <figure class="media" style="--ar: 3/4;">
